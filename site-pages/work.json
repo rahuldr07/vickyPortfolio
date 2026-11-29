@@ -430,7 +430,7 @@
   "h": 1280,
   "duration": 26,
   "ai": false,
-  "uploaded": "2026-05-24",
+  "uploaded": "2026-05-24T16:56:23+05:30",
   "meta": "Video & Motion"
  },
  {
@@ -446,7 +446,7 @@
   "h": 1280,
   "duration": 10,
   "ai": true,
-  "uploaded": "2026-08-17",
+  "uploaded": "2026-08-17T17:04:40Z",
   "meta": "New Day Organics \u00b7 AI video"
  },
  {
@@ -462,7 +462,7 @@
   "h": 1280,
   "duration": 10,
   "ai": true,
-  "uploaded": "2026-08-17",
+  "uploaded": "2026-08-17T17:04:40Z",
   "meta": "New Day Organics \u00b7 AI video"
  },
  {
@@ -478,7 +478,7 @@
   "h": 1280,
   "duration": 23,
   "ai": true,
-  "uploaded": "2026-08-17",
+  "uploaded": "2026-08-17T17:04:40Z",
   "meta": "AI video"
  }
 ]

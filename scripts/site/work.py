@@ -166,9 +166,10 @@ for slug, title, client, cat, desc, src, extra in WORKS:
         import datetime
         it.update(type="video", src=f"/gk/work/all/{slug}.mp4", thumb=f"/gk/work/all/{slug}.webp",
                   w=int(w), h=int(hh), duration=round(dur), ai=bool(extra.get("ai")),
-                  uploaded=(subprocess.run(["git", "-C", ROOT, "log", "--diff-filter=A", "--format=%as", "--", path],
+                  uploaded=(subprocess.run(["git", "-C", ROOT, "log", "--diff-filter=A", "--format=%aI", "--", path],
                                            capture_output=True, text=True).stdout.split() or
-                            [datetime.date.fromtimestamp(os.path.getmtime(path)).isoformat()])[-1])
+                            [datetime.datetime.fromtimestamp(os.path.getmtime(path), tz=datetime.timezone.utc)
+                             .isoformat(timespec="seconds")])[-1])
     else:
         thumb = os.path.join(MEDIA, slug + "-720.webp")
         large = os.path.join(MEDIA, slug + "-1600.webp")
