@@ -111,6 +111,8 @@ for i, it in enumerate(work):
     if it.get("client"):
         facts.append(f'<dt>Client</dt><dd>{it["client"]}</dd>')
     facts.append(f'<dt>Category</dt><dd><a href="{cat_url}">{cat}</a></dd>')
+    if it["type"] == "video":
+        facts.append('<dt>Service</dt><dd><a href="/freelance-video-editor-bangalore">Freelance video editing in Bangalore</a></dd>')
     if it.get("ai"):
         facts.append('<dt>Made with</dt><dd>AI-generated footage, edited by Geetha Krishna</dd>')
     if it.get("pdf"):

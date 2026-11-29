@@ -33,13 +33,13 @@ ABOUT = ('I’m Geetha Krishna, an independent freelance graphic designer and vi
          'and motion graphics and create AI UGC ads and AI video ads. I also design UI and web screens in Figma, Adobe XD and Wix. I work directly with startups, small businesses, creators and brands in Bangalore, across India '
          'and worldwide. Available for freelance projects, and open to full-time and part-time roles.')
 LINKS = [('freelance-graphic-designer-bangalore', 'Hire a freelance graphic designer in Bangalore'),
+         ('freelance-video-editor-bangalore', 'Hire a freelance video editor in Bangalore'),
          ('freelancer-bangalore', 'Individual freelancer in Bangalore'),
          ('remote-graphic-designer', 'Remote graphic designer'),
          ('freelance-graphic-designer', 'Hire a freelance graphic designer'),
          ('freelance-logo-designer', 'Freelance logo designer'),
          ('freelance-video-editor', 'Freelance video editor'),
          ('ai-ugc-ads', 'AI UGC ads & AI video editing'),
-         ('freelance-video-editor-bangalore', 'Video editor in Bangalore'),
          ('ui-designer-bangalore', 'UI designer in Bangalore')]
 SKILLS = ['Logo design', 'Brand identity', 'Poster design', 'Social media creatives', 'Magazine & editorial design',
           'Menu cards & print', 'Hoardings & web banners', 'Video editing', 'Reels & shorts', 'Motion graphics',

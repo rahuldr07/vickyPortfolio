@@ -24,6 +24,13 @@ LINKEDIN = 'https://www.linkedin.com/in/krishnadezyner'
 work = json.load(open(os.path.join(SP, 'work.json'), encoding='utf-8'))
 shell = open(os.path.join(SP, 'work.html'), encoding='utf-8').read()
 
+VIDEO_PROCESS = [
+    ('Share your footage', 'Send your clips, brief, references and deadline.'),
+    ('First cut', 'I edit a first version with pacing, music and captions.'),
+    ('Revisions', 'We refine the edit together with your feedback.'),
+    ('Final export', 'I deliver the finished video in the sizes and formats you need.'),
+]
+
 PAGES = [
     dict(
         slug='freelance-graphic-designer-bangalore',
@@ -70,14 +77,14 @@ PAGES = [
     ),
     dict(
         slug='freelance-video-editor-bangalore',
-        title='Freelance Video Editor & AI Video Editor in Bangalore | Geetha Krishna',
-        desc=('Hire Geetha Krishna, a freelance video editor and AI video editor in Bangalore (Bengaluru): reels, '
-              'product films, motion graphics, AI video ads and UGC ads for brands. Remote worldwide too.'),
-        eyebrow='Freelance video editor & AI video editor · Bangalore',
-        h1='Freelance Video Editor & AI Video Editor in Bangalore',
-        lede=('I’m Geetha Krishna, a freelance video editor and AI video editor based in Bengaluru with 5+ years and '
-              '100+ projects. I edit reels, product films and motion graphics, and I create AI-generated video ads and '
-              'UGC-style ads for brands in Bangalore, across India and worldwide.'),
+        title='Individual Freelance Video Editor in Bangalore | Geetha Krishna',
+        desc=('Work directly with Geetha Krishna, a freelance video editor in Bangalore for reels, product films, '
+              'motion graphics and AI video ads.'),
+        eyebrow='Independent video editor · Bangalore, India',
+        h1='Hire a Freelance Video Editor in Bangalore',
+        lede=('I’m Geetha Krishna, an individual freelance video editor based in Bengaluru. I edit reels, product films '
+              'and motion graphics, and create AI-assisted and UGC-style ads. You’ll work with me directly from the brief '
+              'to the final export, in Bangalore or remotely.'),
         service='Freelance video editing',
         place='in Bangalore',
         services=[('Product films & commercials', 'Short brand films with clean pacing and studio-quality finish.'),
@@ -89,8 +96,12 @@ PAGES = [
         tools='Premiere Pro, After Effects and DaVinci Resolve',
         cats=['Video & Motion'],
         max_cards=6,
-        faq=[('Are you a freelance video editor based in Bangalore?',
-              'Yes. I’m based in Bengaluru (Bangalore) and edit for brands in Bangalore, across India and worldwide, remotely or on-site.'),
+        process=VIDEO_PROCESS,
+        portfolio_intro=('My video work includes the Dragon Sour cocktail film, the New Day Organics skincare commercial '
+                         'and a UGC-style product ad for a magnetic tool mat.'),
+        faq=[('Are you an individual freelance video editor in Bangalore?',
+              'Yes. I’m an independent video editor based in Bengaluru, and I handle your edit directly. I work with '
+              'local clients in Bangalore and remotely with clients across India and abroad.'),
              ('What kind of videos do you edit?',
               'Product films and commercials, social reels and shorts, motion graphics, AI video and UGC-style ads.'),
              ('Do you do AI video editing in Bangalore?',
@@ -195,11 +206,11 @@ PAGES += [
     ),
     dict(
         slug='freelance-video-editor',
-        title='Freelance Video Editor & AI Video Editor for Hire | Geetha Krishna',
+        title='Remote Freelance Video Editor | Geetha Krishna',
         desc=('Hire Geetha Krishna, an independent freelance video editor and AI video editor: reels, YouTube videos, '
               'product films, motion graphics, AI video ads and UGC ads. Remote for clients worldwide.'),
         eyebrow='Independent freelance video editor & AI video editor · Remote worldwide',
-        h1='Freelance Video Editor & AI Video Editor for Hire',
+        h1='Hire a Remote Freelance Video Editor',
         lede=('Looking for a freelance video editor or an AI video editor? I’m Geetha Krishna, an independent video '
               'editor and graphic designer with 5+ years and 100+ projects. I edit Instagram reels, YouTube videos, '
               'product films and motion graphics, and I create AI-generated video ads and UGC-style ads for brands and '
@@ -216,10 +227,9 @@ PAGES += [
         cats=['Video & Motion'],
         max_cards=6,
         why=WHY_FREELANCER,
-        process=[('Share your footage', 'Send your clips, brief, references and deadline.'),
-                 ('First cut', 'I edit a first version with pacing, music and captions.'),
-                 ('Revisions', 'We refine the edit together with your feedback.'),
-                 ('Final export', 'You get final videos sized for every platform.')],
+        process=VIDEO_PROCESS,
+        portfolio_intro=('I edit footage for short-form social video, brand films and ads. I also create and edit '
+                         'AI-generated footage for product commercials.'),
         faq=[('Are you an individual freelance video editor?',
               'Yes. I’m an independent freelance video editor, so you work with me directly from footage to final export.'),
              ('What videos do you edit?',
@@ -569,6 +579,10 @@ def build(p):
     related = ''.join(f'<li><a class="gk-btn gk-btn-ghost" href="/{o["slug"]}">{esc(o["h1"])}</a></li>'
                       for o in PAGES if o is not p)
     local = p['place'] == 'in Bangalore'
+    portfolio_intro = p.get('portfolio_intro', (
+        'Every project starts with a clear brief and ends with files that are ready for print, web and social. '
+        'I’ve worked with brands such as GreenMonk Energy Drink, Buddha-CEO Quantum Foundation and Coastal Cravings, '
+        'and with Pixel Scoop Studios.'))
     extra = ''
     if p.get('why'):
         extra += ('<section class="gk-lp-sec"><h2>Why hire an independent freelancer</h2><ul class="gk-lp-services">'
@@ -598,9 +612,7 @@ def build(p):
         '<p class="gk-lp-more"><a class="gk-btn gk-btn-ghost" href="/work">See all projects</a></p></section>'
         '<div class="gk-lp">'
         '<section class="gk-lp-sec"><h2>Why work with me</h2>'
-        '<p class="gk-lp-text">Every project starts with a clear brief and ends with files that are ready for print, web '
-        'and social. I’ve worked with brands such as GreenMonk Energy Drink, Buddha-CEO Quantum Foundation and Coastal '
-        f'Cravings, and with Pixel Scoop Studios. My tools: {esc(p["tools"])}.</p></section>'
+        f'<p class="gk-lp-text">{esc(portfolio_intro)} My tools: {esc(p["tools"])}.</p></section>'
         f'<section class="gk-lp-sec"><h2>Frequently asked questions</h2><div class="gk-lp-faq">{faq}</div></section>'
         '<section class="gk-lp-sec"><h2>Start your project</h2>'
         '<p class="gk-lp-text">Available now for freelance projects, and open to full-time and part-time roles, '
@@ -641,7 +653,7 @@ def build(p):
          'hasOfferCatalog': {'@type': 'OfferCatalog', 'name': p['service'], 'itemListElement': [
              {'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': t, 'description': d}} for t, d in p['services']]}},
         {'@type': 'Person', '@id': SITE + '/#person', 'name': 'Geetha Krishna',
-         'jobTitle': 'Independent Freelance Graphic Designer', 'url': SITE + '/', 'email': EMAIL,
+         'jobTitle': 'Independent Freelance Graphic Designer and Video Editor', 'url': SITE + '/', 'email': EMAIL,
          'sameAs': [LINKEDIN], 'address': {'@type': 'PostalAddress', 'addressLocality': 'Bengaluru',
                                            'addressRegion': 'Karnataka', 'addressCountry': 'IN'}},
         {'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': [

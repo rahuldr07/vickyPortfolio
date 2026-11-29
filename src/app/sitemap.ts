@@ -6,6 +6,8 @@ import work from "../../site-pages/work.json";
 
 const abs = (p: string) => `${SITE_META.siteUrl}${encodeURI(p)}`;
 const modified = (file: string) => statSync(path.join(process.cwd(), "site-pages", file)).mtime;
+// Next's sitemap serializer interpolates video text directly into XML.
+const xmlText = (text: string) => text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
@@ -29,6 +31,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly" as const,
       priority: 0.7,
       images: [abs(item.type === "video" ? item.thumb : item.src)],
+      videos: item.type === "video" ? [{
+        title: xmlText(item.title),
+        description: xmlText(item.description),
+        thumbnail_loc: abs(item.thumb),
+        content_loc: abs(item.src),
+        duration: item.duration,
+        publication_date: item.uploaded,
+      }] : undefined,
     })),
     {
       url: `${SITE_META.siteUrl}/about`,
