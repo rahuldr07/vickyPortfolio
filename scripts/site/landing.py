@@ -27,14 +27,13 @@ shell = open(os.path.join(SP, 'work.html'), encoding='utf-8').read()
 PAGES = [
     dict(
         slug='freelance-graphic-designer-bangalore',
-        title='Freelance Graphic Designer in Bangalore | Geetha Krishna',
-        desc=('Looking for an individual freelance graphic designer in Bangalore? Work with Geetha Krishna for branding, '
-              'digital campaigns, social media graphics and creative design services. Available for remote projects.'),
+        title='Individual Freelance Graphic Designer in Bangalore | Geetha Krishna',
+        desc='Work directly with Geetha Krishna, an individual freelance graphic designer in Bangalore for logos, branding, social media campaigns and print.',
         eyebrow='Independent graphic designer · Bangalore, India',
-        h1='Freelance Graphic Designer in Bangalore',
-        lede=('I’m Geetha Krishna, an independent freelance graphic designer in Bengaluru (Bangalore). I help businesses '
-              'and brands with branding, social media graphics, digital campaigns and print design, working with you '
-              'directly, in Bangalore or remotely.'),
+        h1='Hire a Freelance Graphic Designer in Bangalore',
+        lede=('I’m Geetha Krishna, an individual freelance graphic designer based in Bengaluru. I design logos, '
+              'brand identities, social media campaigns and print materials. You’ll work with me directly from '
+              'the first brief to the final files, in Bangalore or remotely.'),
         service='Freelance graphic design',
         place='in Bangalore',
         long=True,
@@ -505,8 +504,9 @@ def bangalore_main(p, grid, faq, related):
             f'standees, banners, magazines and books. <a href="/about" {link}>More about me</a>.'))
         # 3. Independent services
         + sec('Independent Graphic Design Services', text(
-            'When you hire me you work with one designer from the first brief to the final files, not an agency team. '
-            'That keeps communication simple, feedback quick and your brand consistent everywhere it appears.')
+            'I take on one-off jobs such as a logo, menu or event poster, as well as ongoing design work for '
+            'campaigns and social media. I prepare the final files for the places you’ll use them, from print '
+            'and signage to websites and social platforms.')
             + '<div style="margin-top:22px">' + cards(p['services']) + '</div>')
         # 4. Remote
         + sec('Remote Graphic Design Services', text(

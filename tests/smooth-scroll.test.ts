@@ -31,7 +31,7 @@ const scrollTriggerMock = vi.hoisted(() => ({
 
 vi.mock("lenis", () => {
   class MockLenis {
-    options;
+    options: (typeof lenisMock.instances)[number]["options"];
     handlers = new Map<string, () => void>();
     on = vi.fn((event: string, callback: () => void) => {
       this.handlers.set(event, callback);
