@@ -1042,7 +1042,7 @@ export const CONTACT = {
   phone: "+917989228383",
   socials: [
     { label: "LinkedIn", href: "https://www.linkedin.com/in/krishnadezyner" },
-    { label: "Instagram", href: undefined },
+    { label: "Instagram", href: "https://www.instagram.com/vicky___royal_/" },
   ],
 } as const;
 

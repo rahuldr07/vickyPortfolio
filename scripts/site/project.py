@@ -10,6 +10,17 @@ ROOT = sys.argv[1]
 SP = os.path.join(ROOT, "site-pages")
 SITE = "{{SITE_URL}}"
 work = json.load(open(os.path.join(SP, "work.json")))
+# "About this project" write-ups, one list of paragraphs per slug
+STORIES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "project_stories.json"), encoding="utf-8"))
+HIRE = {  # where each project's "Need something similar?" line points
+    "Brand Identity": ("/freelance-logo-designer", "Hire me as your freelance logo designer"),
+    "Posters & Campaigns": ("/freelance-graphic-designer-bangalore", "Hire me as your freelance graphic designer in Bangalore"),
+    "Editorial & Print": ("/freelance-graphic-designer", "Hire me as your freelance graphic designer"),
+    "Digital & Outdoor": ("/freelance-graphic-designer-bangalore", "Hire me as your freelance graphic designer in Bangalore"),
+    "Video & Motion": ("/freelance-video-editor-bangalore", "Hire me as your freelance video editor in Bangalore"),
+    "ai": ("/ai-ugc-ads", "See my AI UGC ads and AI video service"),
+    "default": ("/freelance-graphic-designer", "Hire me as your freelance graphic designer"),
+}
 shell = open(os.path.join(SP, "work.html"), encoding="utf-8").read()
 
 # drop the grid page's main, lightbox and its data script
@@ -30,6 +41,10 @@ CSS = """<style>
   box-shadow:0 0 0 1px rgba(255,255,255,.07)}
 .gk-proj-side{display:grid;gap:18px;position:sticky;top:120px}
 .gk-proj-desc{margin:0;font-size:17px;line-height:1.6;color:rgba(244,242,246,.82)}
+.gk-proj-story{max-width:760px;display:grid;gap:14px;margin-top:10px}
+.gk-proj-story h2{margin:0;font:500 28px/1.1 "Wix Madefor Display",sans-serif;letter-spacing:-.03em}
+.gk-proj-story p{margin:0;font-size:17px;line-height:1.7;color:rgba(244,242,246,.78)}
+.gk-proj-story a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .gk-proj-facts{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 18px;font-size:15px;border-top:1px solid rgba(244,242,246,.14);padding-top:16px}
 .gk-proj-facts dt{color:rgba(244,242,246,.6)}
 .gk-proj-facts dd{margin:0}
@@ -122,6 +137,11 @@ for i, it in enumerate(work):
     rel = "".join(f'<li><a href="/work/{w["slug"]}"><img src="{w["thumb"]}" alt="" loading="lazy" decoding="async" '
                   f'width="{w["w"]}" height="{w["h"]}"/><span>{w["title"]}</span></a></li>' for w in related)
     prev_it, next_it = work[(i - 1) % n], work[(i + 1) % n]
+    story = "".join(f"<p>{html.escape(para, quote=False)}</p>" for para in STORIES.get(slug, []))
+    if story:
+        hire_url, hire_text = HIRE.get("ai" if it.get("ai") else cat, HIRE["default"])
+        story = (f'<section class="gk-proj-story"><h2>About this project</h2>{story}'
+                 f'<p>Need something similar? <a href="{hire_url}">{hire_text}</a>.</p></section>')
 
     MAIN = f"""<main class="main gk-proj">
 <article class="gk-proj-wrap">
@@ -139,6 +159,7 @@ for i, it in enumerate(work):
       </div>
     </div>
   </div>
+  {story}
 </article>
 <nav class="gk-proj-pn" aria-label="More projects">
   <a href="/work/{prev_it["slug"]}" rel="prev"><i class="ph ph-arrow-left"></i>{prev_it["title"]}</a>

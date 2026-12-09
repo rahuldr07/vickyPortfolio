@@ -19,6 +19,7 @@ import sys
 ROOT = sys.argv[1]
 SP = os.path.join(ROOT, 'site-pages')
 LINKEDIN = 'https://www.linkedin.com/in/krishnadezyner'
+INSTAGRAM = 'https://www.instagram.com/vicky___royal_/'
 
 PAGES = {
     'index.html': (
@@ -41,7 +42,7 @@ PERSON_EXTRA = {
                     'projects in brand identity, logo design, posters, social media creatives, editorial design and '
                     'video editing. Available for freelance projects, remote worldwide or in '
                     'Bengaluru.'),
-    'sameAs': [LINKEDIN],
+    'sameAs': [LINKEDIN, INSTAGRAM],
     'hasOccupation': [
         {'@type': 'Occupation', 'name': 'Graphic Designer', 'occupationalCategory': '27-1024.00',
          'skills': ('Brand identity, logo design, poster design, social media creatives, editorial and magazine '
