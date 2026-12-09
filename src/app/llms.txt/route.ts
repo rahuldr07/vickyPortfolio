@@ -68,6 +68,8 @@ Photoshop, Illustrator, Premiere Pro, After Effects, DaVinci Resolve, Figma, Ado
 - [Freelance UI Designer in Bangalore](${site}/ui-designer-bangalore): UI and web design in Bangalore: app and website screens in Figma and Adobe XD, Wix websites, web banners
 - [Freelance Graphic Designer in Bangalore](${site}/freelance-graphic-designer-bangalore): hire an individual freelance graphic designer in Bangalore (Bengaluru) for branding, social media graphics, digital campaigns, posters and print
 - [Freelance Video Editor in Bangalore](${site}/freelance-video-editor-bangalore): hire a freelance video editor in Bangalore (Bengaluru) for product films, reels, motion graphics, AI video and UGC ads
+- [Freelance Motion Graphic Designer in Bangalore](${site}/freelance-motion-graphic-designer-bangalore): animated titles, logo animation, motion posts for social media and product animation, in Bangalore (Bengaluru) or remote
+- [Senior Graphic Designer in Bangalore](${site}/senior-graphic-designer-bangalore): senior graphic designer in Bangalore (Bengaluru) with 5+ years and 100+ projects in branding, campaigns, editorial design and video; freelance and contract
 
 ## Projects
 ${sections}

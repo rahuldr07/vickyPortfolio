@@ -65,6 +65,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       { slug: "freelancer-bangalore", cats: ["Brand Identity", "Posters & Campaigns", "Video & Motion"] },
       { slug: "ui-designer-bangalore", cats: ["Digital & Outdoor"] },
       { slug: "remote-graphic-designer", cats: ["Brand Identity", "Posters & Campaigns", "Video & Motion"] },
+      { slug: "freelance-motion-graphic-designer-bangalore", cats: ["Video & Motion"] },
+      { slug: "senior-graphic-designer-bangalore", cats: ["Brand Identity", "Posters & Campaigns", "Editorial & Print"] },
     ].map(({ slug, cats }) => ({
       url: `${SITE_META.siteUrl}/${slug}`,
       lastModified: modified(`${slug}.html`),

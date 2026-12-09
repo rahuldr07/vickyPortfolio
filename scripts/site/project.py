@@ -113,7 +113,7 @@ for i, it in enumerate(work):
         main_entity["sourceOrganization"] = {"@type": "Organization", "name": html.unescape(it["client"])}
 
     ld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "Person", "@id": SITE + "/#person", "name": "Geetha Krishna",
+        {"@type": "Person", "@id": SITE + "/#person", "name": "Geetha Krishna", "alternateName": ["Geethakrishna", "Geetha Krishna Designer"],
          "jobTitle": "Freelance Graphic Designer & Video Editor", "url": SITE + "/"},
         main_entity,
         {"@type": "BreadcrumbList", "itemListElement": [

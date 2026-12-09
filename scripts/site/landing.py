@@ -35,8 +35,8 @@ VIDEO_PROCESS = [
 PAGES = [
     dict(
         slug='freelance-graphic-designer-bangalore',
-        title='Individual Freelance Graphic Designer in Bangalore | Geetha Krishna',
-        desc='Work directly with Geetha Krishna, an individual freelance graphic designer in Bangalore for logos, branding, social media campaigns and print.',
+        title='Freelance Graphic Designer in Bengaluru | Geetha Krishna',
+        desc='Work directly with Geetha Krishna, an individual freelance graphic designer in Bangalore (Bengaluru) for logos, branding, social media campaigns and print.',
         eyebrow='Independent graphic designer · Bangalore, India',
         h1='Hire a Freelance Graphic Designer in Bangalore',
         lede=('I’m Geetha Krishna, an individual freelance graphic designer based in Bengaluru. I design logos, '
@@ -78,9 +78,8 @@ PAGES = [
     ),
     dict(
         slug='freelance-video-editor-bangalore',
-        title='Individual Freelance Video Editor in Bangalore | Geetha Krishna',
-        desc=('Work directly with Geetha Krishna, a freelance video editor in Bangalore for reels, product films, '
-              'motion graphics and AI video ads.'),
+        title='Freelance Video Editor in Bangalore (Bengaluru) | Geetha Krishna',
+        desc='Work directly with Geetha Krishna, a freelance video editor in Bangalore (Bengaluru) for reels, product films, motion graphics and AI video ads.',
         eyebrow='Independent video editor · Bangalore, India',
         h1='Hire a Freelance Video Editor in Bangalore',
         lede=('I’m Geetha Krishna, an individual freelance video editor based in Bengaluru. I edit reels, product films '
@@ -135,8 +134,7 @@ PAGES += [
     dict(
         slug='freelance-graphic-designer',
         title='Freelance Graphic Designer for Hire | Geetha Krishna',
-        desc=('Hire Geetha Krishna, an independent freelance graphic designer (5+ years, 100+ projects) for logos, '
-              'branding, posters, social media and print. Remote for clients worldwide, based in India.'),
+        desc='Hire Geetha Krishna, an independent freelance graphic designer (5+ years, 100+ projects): logos, branding, posters, social media and print. Remote worldwide.',
         eyebrow='Independent freelance graphic designer · Remote worldwide',
         h1='Freelance Graphic Designer for Hire',
         lede=('Looking for a freelance graphic designer? I’m Geetha Krishna, an independent graphic designer with 5+ years '
@@ -170,9 +168,8 @@ PAGES += [
     ),
     dict(
         slug='freelance-logo-designer',
-        title='Freelance Logo Designer & Brand Identity Designer | Geetha Krishna',
-        desc=('Hire Geetha Krishna, a freelance logo designer and brand identity designer for startups and small '
-              'businesses. Logos, emblems and brand marks, remote for clients worldwide.'),
+        title='Freelance Logo & Brand Identity Designer | Geetha Krishna',
+        desc='Hire Geetha Krishna, a freelance logo and brand identity designer for startups and small businesses: logos, emblems and brand marks. Remote worldwide.',
         eyebrow='Freelance logo & brand identity designer',
         h1='Freelance Logo Designer',
         lede=('I’m Geetha Krishna, an independent graphic designer who creates logos and brand identities for startups, '
@@ -206,8 +203,7 @@ PAGES += [
     dict(
         slug='freelance-video-editor',
         title='Remote Freelance Video Editor | Geetha Krishna',
-        desc=('Hire Geetha Krishna, an independent freelance video editor and AI video editor: reels, YouTube videos, '
-              'product films, motion graphics, AI video ads and UGC ads. Remote for clients worldwide.'),
+        desc='Hire Geetha Krishna, an independent freelance video editor: reels, YouTube videos, product films, motion graphics, AI video and UGC ads. Remote worldwide.',
         eyebrow='Independent freelance video editor & AI video editor · Remote worldwide',
         h1='Hire a Remote Freelance Video Editor',
         lede=('Looking for a freelance video editor or an AI video editor? I’m Geetha Krishna, an independent video '
@@ -247,9 +243,8 @@ PAGES += [
     ),
     dict(
         slug='ai-ugc-ads',
-        title='AI UGC Ads Creator & AI Video Editor for Hire | Geetha Krishna',
-        desc=('Hire Geetha Krishna to create AI UGC ads and AI video ads for your brand: AI-generated UGC-style ads, '
-              'product commercials and ad variants, edited and captioned. Freelance, remote worldwide.'),
+        title='AI UGC Ads Creator & AI Video Editor | Geetha Krishna',
+        desc='Hire Geetha Krishna for AI UGC ads and AI video ads: UGC-style ads, AI product commercials and ad variants, edited and captioned. Remote worldwide.',
         eyebrow='AI UGC ads · AI video editing · Freelance',
         h1='AI UGC Ads & AI Video Editing',
         lede=('Need AI UGC ads for your brand? I’m Geetha Krishna, a freelance video editor and AI video editor based '
@@ -295,9 +290,8 @@ PAGES += [
     # "freelancer in Bangalore" / "individual freelancer in Bangalore": one person, every creative skill
     dict(
         slug='freelancer-bangalore',
-        title='Individual Freelancer in Bangalore: Designer, Video Editor & UI | Geetha Krishna',
-        desc=('Geetha Krishna is an individual freelancer in Bangalore (Bengaluru): graphic design, logos, social '
-              'media, video editing, AI UGC ads and UI design. One person, direct communication, no agency.'),
+        title='Individual Freelancer in Bangalore | Geetha Krishna',
+        desc='Geetha Krishna, an individual freelancer in Bangalore (Bengaluru): graphic design, logos, social media, video editing, AI UGC ads and UI design. No agency.',
         eyebrow='Individual freelancer · Bangalore (Bengaluru)',
         h1='Individual Freelancer in Bangalore',
         lede=('Looking for a freelancer in Bangalore? I’m Geetha Krishna, an individual freelance graphic designer, '
@@ -333,9 +327,8 @@ PAGES += [
     ),
     dict(
         slug='ui-designer-bangalore',
-        title='Freelance UI Designer & Web Designer in Bangalore | Geetha Krishna',
-        desc=('Hire Geetha Krishna, a freelance UI designer and web designer in Bangalore (Bengaluru): app and website '
-              'screens in Figma and Adobe XD, Wix websites, web banners and visual design.'),
+        title='Freelance UI & Web Designer in Bangalore | Geetha Krishna',
+        desc='Hire Geetha Krishna, a freelance UI and web designer in Bangalore (Bengaluru): app and website screens in Figma and Adobe XD, Wix websites and web banners.',
         eyebrow='Freelance UI & web designer · Bangalore',
         h1='Freelance UI Designer in Bangalore',
         lede=('I’m Geetha Krishna, a graphic and web designer in Bengaluru who also designs UI. I’ve designed UI '
@@ -370,9 +363,8 @@ PAGES += [
     # "remote graphic designer" / "remote freelance designer Bangalore / India"
     dict(
         slug='remote-graphic-designer',
-        title='Remote Graphic Designer & Video Editor from Bangalore, India | Geetha Krishna',
-        desc=('Hire Geetha Krishna, a remote freelance graphic designer and video editor based in Bangalore, India: '
-              'logos, branding, social media, reels and AI UGC ads for clients anywhere, delivered online.'),
+        title='Remote Graphic Designer & Video Editor | Geetha Krishna',
+        desc='Hire Geetha Krishna, a remote freelance graphic designer and video editor based in Bangalore, India: logos, branding, social media, reels and AI UGC ads.',
         eyebrow='Remote freelance designer · Bangalore, India · Worldwide',
         h1='Remote Graphic Designer from Bangalore',
         lede=('Need a remote graphic designer? I’m Geetha Krishna, a freelance graphic designer and video editor based '
@@ -408,6 +400,90 @@ PAGES += [
               'Logos and branding, social media creatives, posters and print, video editing, AI video and AI UGC ads, '
               'and UI and web design.'),
              ('How do I start a remote project?',
+              f'Use the Let’s Talk form on this page, message me on WhatsApp, or email {EMAIL} with your brief and deadline.')],
+    ),
+]
+
+# Searches for a "freelance motion graphic designer in Bangalore" and a "senior graphic designer in Bangalore"
+PAGES += [
+    dict(
+        slug='freelance-motion-graphic-designer-bangalore',
+        title='Freelance Motion Graphic Designer in Bangalore | Geetha Krishna',
+        desc=('Hire Geetha Krishna, a freelance motion graphic designer in Bangalore (Bengaluru) for animated titles, '
+              'logo animation, motion posts and product animation.'),
+        eyebrow='Independent motion graphic designer · Bangalore, India',
+        h1='Hire a Freelance Motion Graphic Designer in Bangalore',
+        lede=('I’m Geetha Krishna, a freelance motion graphic designer and video editor based in Bengaluru. I create '
+              'animated titles, kinetic typography, logo animations and motion posts for social media, and finish them '
+              'with a clean edit. Because I also design brand graphics, your motion work stays true to your brand. You '
+              'work with me directly, in Bangalore or remotely.'),
+        service='Freelance motion graphic design',
+        place='in Bangalore',
+        services=[('Animated titles & captions', 'Title cards, lower thirds and captions that carry the story.'),
+                  ('Logo animation', 'Logo reveals and animated brand marks for intros, outros and social posts.'),
+                  ('Social media motion posts', 'Posters and campaign creatives turned into short animated posts and reels.'),
+                  ('Product animation & AI motion', 'Product shots made with AI video and finished in After Effects.'),
+                  ('Promo & explainer motion', 'Short animated promos that explain an offer, event or product.'),
+                  ('Editing & finishing', 'Pacing, music, colour and exports for every platform.')],
+        tools='After Effects, Premiere Pro, DaVinci Resolve, Photoshop and Illustrator',
+        cats=['Video & Motion'],
+        max_cards=6,
+        process=VIDEO_PROCESS,
+        portfolio_intro=('My motion and video work includes the New Day Organics serum commercial and finale cut, the '
+                         'Dragon Sour cocktail film and a UGC-style ad for a magnetic tool mat, backed by 5+ years of '
+                         'graphic design for brands such as GreenMonk Energy Drink and Buddha-CEO Quantum Foundation.'),
+        faq=[('Are you a freelance motion graphic designer in Bangalore?',
+              'Yes. I’m an independent motion graphic designer and video editor based in Bengaluru (Bangalore). You '
+              'work with me directly, in person in Bangalore or remotely.'),
+             ('What kind of motion graphics do you create?',
+              'Animated titles and captions, logo animations, kinetic typography, animated social media posts, product '
+              'animation and short promo videos.'),
+             ('Can you animate my existing logo or posters?',
+              'Yes. I can animate your logo and turn existing posters and social creatives into short motion posts, '
+              'keeping your brand colours and fonts.'),
+             ('Which software do you use for motion graphics?',
+              'After Effects for motion design, Premiere Pro and DaVinci Resolve for editing and colour, and Photoshop '
+              'and Illustrator for the artwork.'),
+             ('How do I start a motion graphics project with you?',
+              f'Use the Let’s Talk form on this page, message me on WhatsApp, or email {EMAIL} with your brief, '
+              'references and deadline.')],
+    ),
+    dict(
+        slug='senior-graphic-designer-bangalore',
+        title='Senior Graphic Designer in Bangalore | Geetha Krishna',
+        desc=('Geetha Krishna, a senior graphic designer in Bangalore (Bengaluru) with 5+ years and 100+ projects in '
+              'branding, campaigns, editorial design and video.'),
+        eyebrow='Senior graphic designer · 5+ years · Bangalore, India',
+        h1='Senior Graphic Designer in Bangalore',
+        lede=('I’m Geetha Krishna, a senior graphic designer based in Bengaluru with 5+ years and 100+ projects. I’ve '
+              'designed for brands such as GreenMonk Energy Drink, Buddha-CEO Quantum Foundation and Coastal Cravings, '
+              'from logos and campaign key visuals to complete magazine editions and video. I take on senior-level '
+              'freelance and contract design work, in Bangalore or remotely.'),
+        service='Senior graphic design',
+        place='in Bangalore',
+        services=[('Brand identity systems', 'Logos, colour, type and the rules that keep a brand consistent.'),
+                  ('Campaign key visuals', 'One strong idea adapted into posters, social posts, banners and hoardings.'),
+                  ('Magazine & editorial design', 'Covers, contents and inner layouts for complete print and digital editions.'),
+                  ('Print & outdoor', 'Menus, brochures, billboards and hoardings prepared at full print size.'),
+                  ('Social media design', 'Templates and monthly creatives that keep a feed on-brand.'),
+                  ('Video & motion', 'Reels, product films and motion graphics alongside the design work.')],
+        tools='Photoshop, Illustrator, Figma, Premiere Pro and After Effects',
+        cats=['Brand Identity', 'Posters & Campaigns', 'Editorial & Print', 'Digital & Outdoor'],
+        mix=True,
+        max_cards=9,
+        process=PROCESS,
+        faq=[('Are you a senior graphic designer in Bangalore?',
+              'Yes. I’m a graphic designer based in Bengaluru (Bangalore) with more than 5 years and over 100 projects '
+              'across branding, campaigns, editorial design and video.'),
+             ('What kind of projects have you handled?',
+              'Logo and identity work for Coastal Cravings and GK Constructions, a poster series for GreenMonk Energy '
+              'Drink, complete magazine editions for Buddha-CEO Quantum Foundation, and school, real-estate and event campaigns.'),
+             ('Can you handle a brand or campaign from start to finish?',
+              'Yes. I can take a project from the first idea to final files, for example a key visual adapted into '
+              'posters, social posts, web banners and hoardings.'),
+             ('Are you available for long-term or contract work?',
+              'Yes. I take on one-off projects, ongoing monthly design and longer contract engagements, remote or in Bengaluru.'),
+             ('How do I contact you?',
               f'Use the Let’s Talk form on this page, message me on WhatsApp, or email {EMAIL} with your brief and deadline.')],
     ),
 ]
@@ -647,7 +723,7 @@ def build(p):
                        + [{'@type': 'Country', 'name': 'India'}, {'@type': 'Place', 'name': 'Worldwide'}],
          'hasOfferCatalog': {'@type': 'OfferCatalog', 'name': p['service'], 'itemListElement': [
              {'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': t, 'description': d}} for t, d in p['services']]}},
-        {'@type': 'Person', '@id': SITE + '/#person', 'name': 'Geetha Krishna',
+        {'@type': 'Person', '@id': SITE + '/#person', 'name': 'Geetha Krishna', 'alternateName': ['Geethakrishna', 'Geetha Krishna Designer'],
          'jobTitle': 'Independent Freelance Graphic Designer and Video Editor', 'url': SITE + '/', 'email': EMAIL,
          'sameAs': [LINKEDIN, INSTAGRAM], 'address': {'@type': 'PostalAddress', 'addressLocality': 'Bengaluru',
                                            'addressRegion': 'Karnataka', 'addressCountry': 'IN'}},

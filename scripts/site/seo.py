@@ -18,7 +18,7 @@ PHONE = "+917989228383"
 OG = SITE + "/gk/og.jpg"
 SERVICES = ["Graphic Design", "Logo Design", "Brand Identity Design", "Poster Design", "Social Media Creatives",
             "Magazine and Editorial Design", "Menu Card Design", "Hoarding and Web Banner Design",
-            "Video Editing", "AI Video Production"]
+            "Video Editing", "AI Video Production", "Motion Graphic Design"]
 work = json.load(open(os.path.join(ROOT, "site-pages", "work.json")))
 
 PERSON = {

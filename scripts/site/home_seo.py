@@ -40,7 +40,9 @@ LINKS = [('freelance-graphic-designer-bangalore', 'Hire a freelance graphic desi
          ('freelance-logo-designer', 'Freelance logo designer'),
          ('freelance-video-editor', 'Freelance video editor'),
          ('ai-ugc-ads', 'AI UGC ads & AI video editing'),
-         ('ui-designer-bangalore', 'UI designer in Bangalore')]
+         ('ui-designer-bangalore', 'UI designer in Bangalore'),
+         ('freelance-motion-graphic-designer-bangalore', 'Motion graphic designer in Bangalore'),
+         ('senior-graphic-designer-bangalore', 'Senior graphic designer in Bangalore')]
 SKILLS = ['Logo design', 'Brand identity', 'Poster design', 'Social media creatives', 'Magazine & editorial design',
           'Menu cards & print', 'Hoardings & web banners', 'Video editing', 'Reels & shorts', 'Motion graphics',
           'AI video editing', 'AI UGC ads', 'AI product commercials', 'Photoshop', 'Illustrator', 'Premiere Pro', 'After Effects', 'DaVinci Resolve',

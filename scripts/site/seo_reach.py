@@ -24,9 +24,8 @@ INSTAGRAM = 'https://www.instagram.com/vicky___royal_/'
 PAGES = {
     'index.html': (
         'Geetha Krishna | Freelance Graphic Designer in Bangalore',
-        'Geetha Krishna is an independent freelance graphic designer based in Bangalore, India. Specialising in '
-        'branding, social media creatives, digital campaigns, print design and visual communication. Available '
-        'for remote freelance projects.'),
+        'Geetha Krishna is a freelance graphic designer, video editor and motion designer in Bangalore (Bengaluru): '
+        'branding, posters, social media, editorial and video.'),
     'about.html': (
         'About Geetha Krishna | Senior Graphic Designer & Video Editor',
         'Geetha Krishna, senior graphic designer & video editor (5+ years, 100+ projects). Open to freelance, '
@@ -42,6 +41,7 @@ PERSON_EXTRA = {
                     'projects in brand identity, logo design, posters, social media creatives, editorial design and '
                     'video editing. Available for freelance projects, remote worldwide or in '
                     'Bengaluru.'),
+    'alternateName': ['Geethakrishna', 'Geetha Krishna Designer'],
     'sameAs': [LINKEDIN, INSTAGRAM],
     'hasOccupation': [
         {'@type': 'Occupation', 'name': 'Graphic Designer', 'occupationalCategory': '27-1024.00',
