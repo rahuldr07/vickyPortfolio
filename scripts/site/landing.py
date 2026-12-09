@@ -111,8 +111,6 @@ PAGES = [
               'Premiere Pro, After Effects and DaVinci Resolve, alongside Photoshop and Illustrator for graphics.'),
              ('Do you work with international clients?',
               'Yes. Projects run remotely, so I edit for brands anywhere, with exports ready for every platform.'),
-             ('Are you available for full-time or part-time video editing roles?',
-              'Yes. I’m open to freelance projects as well as full-time, part-time and contract roles, remote or in Bengaluru.'),
              ('How do I start a video project with you?',
               f'Use the Let’s Talk form on this page, message me on WhatsApp, or email {EMAIL} with your brief, footage and deadline.')],
     ),
@@ -329,9 +327,6 @@ PAGES += [
               'and UI so your brand looks consistent everywhere.'),
              ('Do you take small one-off projects?',
               'Yes. A single logo, poster or reel is fine, and so is ongoing monthly work.'),
-             ('Are you open to full-time or part-time roles in Bangalore?',
-              'Yes. Alongside freelance projects, I’m open to full-time, part-time and contract roles, on-site in '
-              'Bengaluru or remote.'),
              ('How do I contact you?',
               f'Use the Let’s Talk form on this page, message me on WhatsApp, or email {EMAIL} with your brief and deadline.')],
     ),
@@ -408,9 +403,6 @@ PAGES += [
               'that suit your time zone.'),
              ('Can I hire you remotely from outside India?',
               'Yes. Briefs, feedback, calls and file delivery all happen online, so I can work with you from anywhere.'),
-             ('Are you open to remote full-time or part-time roles?',
-              'Yes. Alongside freelance projects, I’m open to remote full-time, part-time and contract roles, or on-site '
-              'in Bengaluru.'),
              ('What can I hire you for remotely?',
               'Logos and branding, social media creatives, posters and print, video editing, AI video and AI UGC ads, '
               'and UI and web design.'),
@@ -615,8 +607,8 @@ def build(p):
         f'<p class="gk-lp-text">{esc(portfolio_intro)} My tools: {esc(p["tools"])}.</p></section>'
         f'<section class="gk-lp-sec"><h2>Frequently asked questions</h2><div class="gk-lp-faq">{faq}</div></section>'
         '<section class="gk-lp-sec"><h2>Start your project</h2>'
-        '<p class="gk-lp-text">Available now for freelance projects, and open to full-time and part-time roles, '
-        'remote worldwide or on-site in Bengaluru.</p>'
+        '<p class="gk-lp-text">Available now for freelance projects and collaborations, '
+        'remote worldwide or in Bengaluru.</p>'
         '<div class="gk-lp-ctas" style="margin-top:18px">'
         f'<a class="gk-btn gk-btn-primary" data-gk-talk href="mailto:{EMAIL}?subject=Project%20enquiry">Let’s Talk</a>'
         f'<a class="gk-btn gk-btn-ghost" href="mailto:{EMAIL}">Email</a>'

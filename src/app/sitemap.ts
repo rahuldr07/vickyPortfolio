@@ -9,6 +9,19 @@ const modified = (file: string) => statSync(path.join(process.cwd(), "site-pages
 // Next's sitemap serializer interpolates video text directly into XML.
 const xmlText = (text: string) => text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
 
+type WorkItem = (typeof work)[number];
+// Each video is described as work by a freelance video editor in Bangalore, and is listed on the
+// homepage and the video landing pages as well as its own project page.
+const videoEntry = (item: WorkItem) => ({
+  title: xmlText(item.title),
+  description: xmlText(`${item.description} Video by Geetha Krishna, freelance video editor and graphic designer in Bangalore.`),
+  thumbnail_loc: abs(item.thumb),
+  content_loc: abs(item.src),
+  duration: item.duration,
+  publication_date: item.uploaded,
+});
+const videos = work.filter((item) => item.type === "video").map(videoEntry);
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
@@ -17,6 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 1,
       images: [abs("/gk/og.jpg"), abs("/gk/work/geetha-portrait.webp")],
+      videos,
     },
     {
       url: `${SITE_META.siteUrl}/work`,
@@ -31,14 +45,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly" as const,
       priority: 0.7,
       images: [abs(item.type === "video" ? item.thumb : item.src)],
-      videos: item.type === "video" ? [{
-        title: xmlText(item.title),
-        description: xmlText(item.description),
-        thumbnail_loc: abs(item.thumb),
-        content_loc: abs(item.src),
-        duration: item.duration,
-        publication_date: item.uploaded,
-      }] : undefined,
+      videos: item.type === "video" ? [videoEntry(item)] : undefined,
     })),
     {
       url: `${SITE_META.siteUrl}/about`,
@@ -64,6 +71,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.9,
       images: work.filter((item) => cats.includes(item.category)).slice(0, 6).map((item) => abs(item.thumb)),
+      videos: cats.includes("Video & Motion") ? videos : undefined,
     })),
   ];
 }

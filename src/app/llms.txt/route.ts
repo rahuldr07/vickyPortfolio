@@ -27,14 +27,13 @@ export function GET() {
 
 > Independent freelance graphic designer and video editor based in Bengaluru, India, with 5+ years and 100+ projects.
 > An independent, individual freelancer (not an agency): clients work with Geetha directly.
-> Available for freelance projects and for full-time or part-time roles, remote worldwide or on-site in Bengaluru.
+> Available for Freelance · Remote · Collaborations: freelance projects for brands, startups, creators and agencies, remote worldwide or in Bengaluru.
 
 ## Hire / contact
 - Email: geethakrishna.designer@gmail.com
 - WhatsApp: https://wa.me/917989228383
 - LinkedIn: https://www.linkedin.com/in/krishnadezyner
-- Resume (PDF): ${site}/resume/geetha-krishna-resume.pdf
-- Work types: freelance, full-time, part-time, contract; remote (worldwide) or Bengaluru
+- Work: freelance projects, one-off or ongoing; remote (worldwide) or in Bengaluru
 
 ## Services
 - Logo design and brand identity

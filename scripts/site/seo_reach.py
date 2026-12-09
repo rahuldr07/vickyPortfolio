@@ -39,7 +39,7 @@ PERSON_EXTRA = {
     'jobTitle': 'Independent Freelance Graphic Designer',
     'description': ('Independent freelance graphic designer and video editor based in Bengaluru, India, with 5+ years and 100+ '
                     'projects in brand identity, logo design, posters, social media creatives, editorial design and '
-                    'video editing. Open to freelance, full-time and part-time work, remote worldwide or on-site in '
+                    'video editing. Available for freelance projects, remote worldwide or in '
                     'Bengaluru.'),
     'sameAs': [LINKEDIN],
     'hasOccupation': [
@@ -51,8 +51,8 @@ PERSON_EXTRA = {
          'skills': 'Video editing, motion graphics, product films, AI video, Adobe Premiere Pro, After Effects, DaVinci Resolve',
          'occupationLocation': [{'@type': 'City', 'name': 'Bengaluru'}, {'@type': 'Country', 'name': 'India'}]},
     ],
-    'seeks': {'@type': 'Demand', 'name': 'Freelance, full-time or part-time graphic design and video editing work',
-              'description': 'Freelance projects and full-time or part-time roles, remote worldwide or on-site in Bengaluru, India.'},
+    'seeks': {'@type': 'Demand', 'name': 'Freelance graphic design and video editing projects',
+              'description': 'Freelance projects for brands, startups, creators and agencies, remote worldwide or in Bengaluru, India.'},
 }
 SERVICE_DESC = ('Graphic design and video editing by Geetha Krishna, an independent designer in Bengaluru, India, '
                 'working with clients worldwide.')
@@ -113,7 +113,7 @@ VISIBLE = [  # About page CTA + screen-reader heading
 work = json.load(open(os.path.join(SP, 'work.json'), encoding='utf-8'))
 PAGES['work.html'] = (PAGES['work.html'][0],
                       f'{len(work)} projects by Geetha Krishna: brand identity, logos, posters, magazines, billboards '
-                      'and AI video. Hire for freelance, full-time or part-time work.')
+                      'and AI video. Hire for freelance projects, remote or in Bengaluru.')
 
 changed = 0
 for f in glob.glob(os.path.join(SP, '*.html')) + glob.glob(os.path.join(SP, 'work', '*.html')):
