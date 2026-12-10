@@ -19,7 +19,6 @@ import sys
 ROOT = sys.argv[1]
 SP = os.path.join(ROOT, 'site-pages')
 LINKEDIN = 'https://www.linkedin.com/in/krishnadezyner'
-INSTAGRAM = 'https://www.instagram.com/vicky___royal_/'
 BEHANCE = 'https://www.behance.net/krishnap31'
 TWINE = 'https://www.twine.net/geethakrishna'
 
@@ -44,7 +43,7 @@ PERSON_EXTRA = {
                     'video editing. Available for freelance projects, remote worldwide or in '
                     'Bengaluru.'),
     'alternateName': ['Geethakrishna', 'Geetha Krishna Designer'],
-    'sameAs': [LINKEDIN, INSTAGRAM, BEHANCE, TWINE],
+    'sameAs': [LINKEDIN, BEHANCE, TWINE],
     'hasOccupation': [
         {'@type': 'Occupation', 'name': 'Graphic Designer', 'occupationalCategory': '27-1024.00',
          'skills': ('Brand identity, logo design, poster design, social media creatives, editorial and magazine '

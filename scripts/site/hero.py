@@ -57,7 +57,6 @@ HERO = f"""<section id="home" class="gk-hero">
       <a href="https://wa.me/917989228383" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
       <a href="mailto:{EMAIL}" aria-label="Email"><i class="ph ph-envelope-simple"></i></a>
       <a href="https://www.linkedin.com/in/krishnadezyner" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
-      <a href="https://www.instagram.com/vicky___royal_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
       <a href="https://www.behance.net/krishnap31" target="_blank" rel="noopener noreferrer" aria-label="Behance"><i class="ph ph-behance-logo"></i></a>
     </div>
     <div class="gk-clients gk-in"><small>Worked with</small>

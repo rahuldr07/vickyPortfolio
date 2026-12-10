@@ -21,7 +21,6 @@ SITE = '{{SITE_URL}}'
 EMAIL = 'geethakrishna.designer@gmail.com'
 WA = 'https://wa.me/917989228383'
 LINKEDIN = 'https://www.linkedin.com/in/krishnadezyner'
-INSTAGRAM = 'https://www.instagram.com/vicky___royal_/'
 BEHANCE = 'https://www.behance.net/krishnap31'
 TWINE = 'https://www.twine.net/geethakrishna'
 work = json.load(open(os.path.join(SP, 'work.json'), encoding='utf-8'))
@@ -557,8 +556,7 @@ def bangalore_main(p, grid, faq, related):
            f'<a class="gk-btn gk-btn-primary" data-gk-talk href="mailto:{EMAIL}?subject=Project%20enquiry">Let’s Talk</a>'
            f'<a class="gk-btn gk-btn-ghost" href="{WA}" target="_blank" rel="noopener">WhatsApp</a>'
            f'<a class="gk-btn gk-btn-ghost" href="mailto:{EMAIL}">Email</a>'
-           f'<a class="gk-btn gk-btn-ghost" href="{LINKEDIN}" target="_blank" rel="noopener noreferrer">LinkedIn</a>'
-           f'<a class="gk-btn gk-btn-ghost" href="{INSTAGRAM}" target="_blank" rel="noopener noreferrer">Instagram</a></div>')
+           f'<a class="gk-btn gk-btn-ghost" href="{LINKEDIN}" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>')
     link = 'style="color:#a78bfa"'
     return (
         '<main class="main gk-work-main">'
@@ -693,7 +691,6 @@ def build(p):
         f'<a class="gk-btn gk-btn-primary" data-gk-talk href="mailto:{EMAIL}?subject=Project%20enquiry">Let’s Talk</a>'
         f'<a class="gk-btn gk-btn-ghost" href="mailto:{EMAIL}">Email</a>'
         f'<a class="gk-btn gk-btn-ghost" href="{LINKEDIN}" target="_blank" rel="noopener noreferrer">LinkedIn</a>'
-        f'<a class="gk-btn gk-btn-ghost" href="{INSTAGRAM}" target="_blank" rel="noopener noreferrer">Instagram</a>'
         '</div></section>'
         f'<section class="gk-lp-sec"><h2>Related services</h2><ul class="gk-lp-related">{related}</ul></section>'
         '</div></main>')
@@ -727,7 +724,7 @@ def build(p):
              {'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': t, 'description': d}} for t, d in p['services']]}},
         {'@type': 'Person', '@id': SITE + '/#person', 'name': 'Geetha Krishna', 'alternateName': ['Geethakrishna', 'Geetha Krishna Designer'],
          'jobTitle': 'Independent Freelance Graphic Designer and Video Editor', 'url': SITE + '/', 'email': EMAIL,
-         'sameAs': [LINKEDIN, INSTAGRAM, BEHANCE, TWINE], 'address': {'@type': 'PostalAddress', 'addressLocality': 'Bengaluru',
+         'sameAs': [LINKEDIN, BEHANCE, TWINE], 'address': {'@type': 'PostalAddress', 'addressLocality': 'Bengaluru',
                                            'addressRegion': 'Karnataka', 'addressCountry': 'IN'}},
         {'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': [
             {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in p['faq']]},
