@@ -22,6 +22,8 @@ EMAIL = 'geethakrishna.designer@gmail.com'
 WA = 'https://wa.me/917989228383'
 LINKEDIN = 'https://www.linkedin.com/in/krishnadezyner'
 INSTAGRAM = 'https://www.instagram.com/vicky___royal_/'
+BEHANCE = 'https://www.behance.net/krishnap31'
+TWINE = 'https://www.twine.net/geethakrishna'
 work = json.load(open(os.path.join(SP, 'work.json'), encoding='utf-8'))
 shell = open(os.path.join(SP, 'work.html'), encoding='utf-8').read()
 
@@ -725,7 +727,7 @@ def build(p):
              {'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': t, 'description': d}} for t, d in p['services']]}},
         {'@type': 'Person', '@id': SITE + '/#person', 'name': 'Geetha Krishna', 'alternateName': ['Geethakrishna', 'Geetha Krishna Designer'],
          'jobTitle': 'Independent Freelance Graphic Designer and Video Editor', 'url': SITE + '/', 'email': EMAIL,
-         'sameAs': [LINKEDIN, INSTAGRAM], 'address': {'@type': 'PostalAddress', 'addressLocality': 'Bengaluru',
+         'sameAs': [LINKEDIN, INSTAGRAM, BEHANCE, TWINE], 'address': {'@type': 'PostalAddress', 'addressLocality': 'Bengaluru',
                                            'addressRegion': 'Karnataka', 'addressCountry': 'IN'}},
         {'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': [
             {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in p['faq']]},

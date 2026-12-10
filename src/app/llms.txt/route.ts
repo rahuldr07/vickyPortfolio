@@ -34,6 +34,8 @@ export function GET() {
 - WhatsApp: https://wa.me/917989228383
 - LinkedIn: https://www.linkedin.com/in/krishnadezyner
 - Instagram: https://www.instagram.com/vicky___royal_/
+- Behance: https://www.behance.net/krishnap31
+- Twine: https://www.twine.net/geethakrishna
 - Work: freelance projects, one-off or ongoing; remote (worldwide) or in Bengaluru
 
 ## Services
