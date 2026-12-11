@@ -3,9 +3,14 @@ import path from "node:path";
 import type { MetadataRoute } from "next";
 import { SITE_META } from "@/content/portfolio";
 import work from "../../site-pages/work.json";
+import lastmod from "../../site-pages/lastmod.json";
 
 const abs = (p: string) => `${SITE_META.siteUrl}${encodeURI(p)}`;
-const modified = (file: string) => statSync(path.join(process.cwd(), "site-pages", file)).mtime;
+// The date each page's HTML last changed, kept by scripts/lastmod.mjs. File times would not do: a
+// deploy checks every file out afresh, so each page would claim to have changed on the deploy day.
+const dates: Record<string, { hash: string; date: string } | undefined> = lastmod;
+const modified = (file: string) =>
+  dates[file] ? new Date(`${dates[file].date}T00:00:00Z`) : statSync(path.join(process.cwd(), "site-pages", file)).mtime;
 // Next's sitemap serializer interpolates video text directly into XML.
 const xmlText = (text: string) => text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
 

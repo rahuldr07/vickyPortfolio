@@ -24,7 +24,7 @@ TWINE = 'https://www.twine.net/geethakrishna'
 
 PAGES = {
     'index.html': (
-        'Geetha Krishna | Freelance Graphic Designer in Bangalore',
+        'Geetha Krishna | Freelance Graphic Designer & Video Editor in Bangalore',
         'Geetha Krishna is a freelance graphic designer, video editor and motion designer in Bangalore (Bengaluru): '
         'branding, posters, social media, editorial and video.'),
     'about.html': (
@@ -37,7 +37,7 @@ PAGES = {
 }
 
 PERSON_EXTRA = {
-    'jobTitle': 'Independent Freelance Graphic Designer',
+    'jobTitle': 'Freelance Graphic Designer & Video Editor',
     'description': ('Independent freelance graphic designer and video editor based in Bengaluru, India, with 5+ years and 100+ '
                     'projects in brand identity, logo design, posters, social media creatives, editorial design and '
                     'video editing. Available for freelance projects, remote worldwide or in '

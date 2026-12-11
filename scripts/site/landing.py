@@ -723,7 +723,7 @@ def build(p):
          'hasOfferCatalog': {'@type': 'OfferCatalog', 'name': p['service'], 'itemListElement': [
              {'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': t, 'description': d}} for t, d in p['services']]}},
         {'@type': 'Person', '@id': SITE + '/#person', 'name': 'Geetha Krishna', 'alternateName': ['Geethakrishna', 'Geetha Krishna Designer'],
-         'jobTitle': 'Independent Freelance Graphic Designer and Video Editor', 'url': SITE + '/', 'email': EMAIL,
+         'jobTitle': 'Freelance Graphic Designer & Video Editor', 'url': SITE + '/', 'email': EMAIL,
          'sameAs': [LINKEDIN, BEHANCE, TWINE], 'address': {'@type': 'PostalAddress', 'addressLocality': 'Bengaluru',
                                            'addressRegion': 'Karnataka', 'addressCountry': 'IN'}},
         {'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': [
@@ -746,22 +746,40 @@ for p in PAGES:
 
 # footer links to the landing pages on every page (internal links help them rank)
 FOOTER = [('freelance-graphic-designer-bangalore', 'Freelance Graphic Designer, Bangalore'),
+          ('freelance-video-editor-bangalore', 'Freelance Video Editor, Bangalore'),
+          ('freelance-motion-graphic-designer-bangalore', 'Motion Graphic Designer, Bangalore'),
           ('freelancer-bangalore', 'Freelancer in Bangalore'),
           ('freelance-graphic-designer', 'Hire a Freelance Designer'),
-          ('freelance-video-editor', 'Freelance Video Editor'),
+          ('freelance-video-editor', 'Remote Video Editor'),
           ('ai-ugc-ads', 'AI UGC Ads')]
 LINKS = ''.join(f'<a href="/{slug}" class="policy-link">{esc(label)}</a>' for slug, label in FOOTER)
+
+
+def dialog_last(h):
+    """Move the contact-form dialog (position: fixed, hidden until opened) after the footer, so the
+    page's own content, not the form's labels and error messages, comes first in the HTML."""
+    i, f = h.find('<div class="form-pop-up"'), h.find('</footer>')
+    if not 0 <= i < f:
+        return h
+    depth = 0
+    for m in re.finditer(r'<(/?)div\b[^>]*>', h[i:]):
+        depth += -1 if m.group(1) else 1
+        if depth == 0:
+            end = i + m.end()
+            break
+    block, h = h[i:end], h[:i] + h[end:]
+    f = h.find('</footer>') + len('</footer>')
+    return h[:f] + block + h[f:]
+
+
 n = 0
 for f in glob.glob(os.path.join(SP, '*.html')) + glob.glob(os.path.join(SP, 'work', '*.html')):
-    h = open(f, encoding='utf-8').read()
-    if 'policy-link">Freelance Graphic Designer, Bangalore</a><a href="/freelancer-bangalore"' in h:
-        continue
-    # replace any older set of landing-page footer links
-    h = re.sub(r'(<div class="footer-policy-links">)(?:<a href="/(?:freelance|ai)-[a-z-]+" class="policy-link">[^<]*</a>)+',
-               r'\1', h)
-    o = '<div class="footer-policy-links">'
-    if o in h:
-        h = h.replace(o, o + LINKS, 1)
+    src = open(f, encoding='utf-8').read()
+    # replace any older set of landing-page footer links (the resume link, which opens in a new tab, stays)
+    h = re.sub(r'(<div class="footer-policy-links">)(?:<a href="/[a-z-]+" class="policy-link">[^<]*</a>)*',
+               lambda m: m.group(1) + LINKS, src, count=1)
+    h = dialog_last(h)
+    if h != src:
         open(f, 'w', encoding='utf-8', newline='').write(h)
         n += 1
-print(f'landing: footer links added on {n} pages')
+print(f'landing: footer links and dialog order set on {n} pages')

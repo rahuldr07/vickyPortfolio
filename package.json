@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "site:build": "sh scripts/site/build.sh",
+    "site:lastmod": "node scripts/lastmod.mjs",
     "lint": "eslint",
     "test": "vitest",
     "test:ci": "vitest run --coverage --passWithNoTests",

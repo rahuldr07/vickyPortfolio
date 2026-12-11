@@ -35,7 +35,6 @@ SERVICE = {
     "description": "Freelance graphic design and video editing studio of Geetha Krishna in Bengaluru.",
     "founder": {"@id": SITE + "/#person"},
     "address": PERSON["address"],
-    "geo": {"@type": "GeoCoordinates", "latitude": 12.9716, "longitude": 77.5946},
     "areaServed": [{"@type": "City", "name": "Bengaluru"}, {"@type": "Country", "name": "India"}],
     "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Design services", "itemListElement": [
         {"@type": "Offer", "itemOffered": {"@type": "Service", "name": s}} for s in SERVICES]},
@@ -130,7 +129,7 @@ for name, cfg in PAGES.items():
 
     if name == "index":
         # one meaningful h1: the name lockup; tagline becomes a paragraph
-        # the h1 is the visible hero label "Freelance Graphic Designer in Bangalore"; the name lockup is a div
+        # the h1 is the visible hero label "Freelance Graphic Designer & Video Editor in Bangalore"; the name lockup is a div
         h = h.replace('<div class="gk-lockup gk-in"><span class="gk-lock-mark">GK</span>'
                       '<span class="gk-lock-name">Geetha<br/>Krishna</span></div>',
                       '<div class="gk-lockup gk-in"><span class="gk-lock-mark" aria-hidden="true">GK</span>'
@@ -139,7 +138,7 @@ for name, cfg in PAGES.items():
         assert 'div class="gk-lockup gk-in"><span class="gk-lock-mark" aria-hidden' in h
         # fill the lockup's spare space with the pen-tool curve art
         h = h.replace('</head>', LOCK_ROLES_CSS + '</head>', 1).replace('</body>', LOCK_ROLES_JS + '</body>', 1)
-        assert '<h1 class="gk-tagline gk-in">Freelance Graphic Designer in Bangalore</h1>' in h
+        assert '<h1 class="gk-tagline gk-in">Freelance Graphic Designer &amp; Video Editor in Bangalore</h1>' in h
         # open-to-work signal above the lockup
         # availability now lives in the pinned top-right badge (polish.py), not in the hero
         h = h.replace('</head>', '<style>.gk-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}'

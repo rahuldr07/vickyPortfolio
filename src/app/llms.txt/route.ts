@@ -23,7 +23,7 @@ export function GET() {
     )
     .join("\n\n");
 
-  const body = `# Geetha Krishna: Independent Freelance Graphic Designer in Bangalore (also Video Editor & AI UGC Ads)
+  const body = `# Geetha Krishna: Independent Freelance Graphic Designer & Video Editor in Bangalore (also AI UGC Ads)
 
 > Independent freelance graphic designer and video editor based in Bengaluru, India, with 5+ years and 100+ projects.
 > An independent, individual freelancer (not an agency): clients work with Geetha directly.
