@@ -299,14 +299,8 @@ for p in pages:
         return tag.replace(' loading="lazy"', '')
     h = re.sub(r'<video[^>]*>', lazy, h)
 
-    # --- home preloader: ~1 s after DOM ready, never stuck, skipped for reduced motion
-    if name == "index.html":
-        h = must(h, 'window.addEventListener("load", () => {', 'document.addEventListener("DOMContentLoaded", () => {', name)
-        h = must(h, "if (!preloder || typeof gsap === 'undefined') {",
-                 "if (!preloder || typeof gsap === 'undefined' || matchMedia('(prefers-reduced-motion: reduce)').matches) {\n"
-                 "      if (preloder) preloder.classList.add('hidden');", name)
-        h = must(h, '}, 2400);', '}, 900);', name)
-        h = must(h, "        (!isBack && !isInternalReferrer) ||\n        pendingPreloader === 'true'\n      );", '        (!isBack && !isInternalReferrer)\n      );', name)  # intro only on a direct landing
+    # (no home preloader: adapt.py removes it so the page shows at once)
+    assert 'class="preloader"' not in h and 'preloader-js' not in h, name
 
     h = must(h, '</head>', NAVFX_CSS + '</head>', name)
     h = must(h, '</head>', CSS, name)

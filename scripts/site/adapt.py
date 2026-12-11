@@ -112,22 +112,11 @@ d.rx(r'<meta content="Superconscious explores[^"]*" name="description"/>',
      f'<meta content="{DESC}" name="description"/>')
 shared(d, n_footer_name=3)  # hero badge, CTA card, footer buttons
 
-# Preloader: the Lottie is a PNG sequence of the Superconscious wordmark, so replace it
-# with a live-text intro in the same style (white, blur-in, per-letter stagger).
-word = "geetha krishna"
-letters = "".join(
-    f'<span class="gk-pl-ch" style="--i:{i}">{"&nbsp;" if c == " " else c}</span>' for i, c in enumerate(word))
-d.rx(r'<div class="lottie-preloader"[^>]*data-src="/gk/lottie/682d7c4461a6cad665ede8a6_2preloader_sqw\.json"[^>]*></div>',
-     f'<div class="gk-preloader" aria-label="Geetha Krishna">{letters}</div>')
-d.rep('</head>', '<style>'
-      '.gk-preloader{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;'
-      'font-family:"Wix Madefor Display",sans-serif;font-weight:500;font-size:clamp(2.75rem,10.5vw,10rem);'
-      'letter-spacing:-0.05em;line-height:1;color:#fff;white-space:nowrap;pointer-events:none}'
-      '.gk-pl-ch{display:inline-block;opacity:0;filter:blur(0.8rem);transform:translateX(0.35em) scale(1.15);'
-      'animation:gkPlIn .9s cubic-bezier(.2,.9,.3,1.15) forwards;animation-delay:calc(0.1s + var(--i) * 0.035s)}'
-      '@keyframes gkPlIn{to{opacity:1;filter:blur(0);transform:none}}'
-      '@media (prefers-reduced-motion:reduce){.gk-pl-ch{animation:none;opacity:1;filter:none;transform:none}}'
-      '</style></head>')
+# No preloader: the template's full-screen intro overlay delayed the first view of the page,
+# so remove it and its script; the home page shows its content as soon as it loads.
+d.rx(r'<div data-stop-scroll="" class="preloader"><div class="lottie-preloader"[^>]*></div>'
+     r'<div data-particles="" class="particles-block"></div></div>', '')
+d.rx(r'<div class="preloader-js w-embed w-script"><script>.*?</script></div>', '')
 
 # Hero
 d.rep('class="headline-mega">superconscious<', 'class="headline-mega">geetha krishna<')

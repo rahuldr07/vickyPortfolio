@@ -200,23 +200,8 @@ JS = """<script>
   document.addEventListener('visibilitychange',function(){ paused=document.hidden; });
   render(false);
 
-  // Intro: wait for the preloader to finish, then reveal copy and deal in the cards.
-  var ins=[].slice.call(hero.querySelectorAll('.gk-in'));
-  if(window.gsap&&!reduce){ gsap.set(ins,{opacity:0,y:24}); gsap.set(slides,{y:80,opacity:0}); }
-  var played=false;
-  function intro(){
-    if(played) return; played=true;
-    if(window.gsap&&!reduce){
-      gsap.to(ins,{opacity:1,y:0,duration:.9,ease:'power3.out',stagger:.08});
-      slides.forEach(function(s,k){ gsap.to(s,{y:0,opacity:pose((k-active+n)%n).opacity,duration:1,ease:'power3.out',delay:.25+k*.12}); });
-    }
-    start();
-  }
-  var pre=document.querySelector('.preloader');
-  function preDone(){ return !pre||pre.classList.contains('hidden')||getComputedStyle(pre).visibility==='hidden'||getComputedStyle(pre).opacity==='0'; }
-  if(preDone()) intro();
-  else { var mo=new MutationObserver(function(){ if(preDone()){ mo.disconnect(); intro(); } });
-         mo.observe(pre,{attributes:true,attributeFilter:['class','style']}); setTimeout(intro,7000); }
+  // No intro animation: the copy and cards are visible from the first paint.
+  start();
 
   // Showreel lightbox
   var modal=document.querySelector('.gk-reel-modal'), mv=modal.querySelector('video'), opener=null;
